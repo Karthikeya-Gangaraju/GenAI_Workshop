@@ -27,7 +27,7 @@ for message in st.session_state.chat_history:
 llm = ChatGroq(
     model="openai/gpt-oss-120b",
     temperature=0.0,
-    groq_api_key=st.secrets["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"],
+    groq_api_key=st.secrets["GROQ_API_KEY"],
 )
 
 # input box
